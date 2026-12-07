@@ -1,27 +1,49 @@
-# Cidade-nova-Roleplay-RP
+# Plugins Java
 
-Projeto em desenvolvimento de um jogo de Roleplay onde os jogadores poderão viver uma experiência em uma cidade virtual.
+Coleção de plugins Java em desenvolvimento para estudos, reutilização e experimentação.
 
-## 🎮 Sobre
+## Sobre
 
-Este repositório reúne os arquivos iniciais do jogo **Cidade Nova Roleplay**, uma proposta de experiência no estilo roleplay dentro de um ambiente urbano.
+Este repositório reúne plugins desenvolvidos em Java. Ele está em fase inicial, portanto requisitos, tecnologias e instruções específicas serão documentados à medida que cada plugin for adicionado.
 
-## 📌 Status do projeto
+## Status do projeto
 
-> 🚧 Projeto em fase inicial. Atualmente, o repositório contém a estrutura básica e aguarda a definição das mecânicas, tecnologias e conteúdo principal.
+🚧 **Em desenvolvimento inicial**
 
-## 🧭 Próximos passos
+- Estrutura do repositório em definição
+- Plugins ainda não documentados individualmente
+- Requisitos e instruções de execução pendentes
 
-- Definir a tecnologia utilizada no jogo
-- Criar uma estrutura inicial de cenas e mapas
-- Estabelecer personagens e profissões
-- Desenvolver mecânicas de interação e economia
-- Preparar as primeiras instruções de execução
+## Objetivos
 
-## 🤝 Como contribuir
+- Organizar plugins Java em um único repositório
+- Compartilhar código reutilizável
+- Documentar padrões de desenvolvimento
+- Facilitar o estudo e a contribuição
 
-Contribuições poderão ser enviadas por meio de Issues e Pull Requests após a definição das diretrizes técnicas do projeto.
+## Estrutura
 
-## 📄 Licença
+A estrutura será organizada conforme os plugins forem implementados. Como referência:
 
-A licença ainda não foi definida.
+```text
+plugins-java/
+├── plugin-exemplo/
+│   ├── src/
+│   └── README.md
+└── README.md
+```
+
+## Como contribuir
+
+1. Faça um fork do repositório.
+2. Crie uma branch para sua alteração.
+3. Adicione ou atualize a documentação necessária.
+4. Submeta um Pull Request com uma descrição clara.
+
+## Licença
+
+Nenhuma licença foi definida até o momento.
+
+## Contato
+
+Para sugestões, dúvidas ou melhorias, abra uma Issue neste repositório.
